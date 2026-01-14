@@ -56,7 +56,7 @@ NovaEngine builds on the incredible work of two major open‑source projects:
 Sodium
 
 Created by CaffeineMC (lead developer: JellySquid)
-GitHub: https://github.com/CaffeineMC/sodium-fabric (github.com in Bing)
+GitHub: https://github.com/CaffeineMC/sodium-fabric 
 VulkanMod
 
 Created by xCollateral  
